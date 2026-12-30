@@ -17,27 +17,11 @@ targets:
       - path: Sources
       - path: Resources
         buildPhase: resources
-    info:
-      path: Support/Info.plist
-      properties:
-        CFBundleDisplayName: 电视遥控器
-        UIDeviceFamily: [1]
-        LSRequiresIPhoneOS: true
-        MinimumOSVersion: "16.0"
-        CFBundleShortVersionString: "0.2"
-        CFBundleVersion: "2"
-        UILaunchScreen: {}
-        UIUserInterfaceStyle: Dark
-        UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait
-        NSLocalNetworkUsageDescription: 需要访问本地网络，用来发现电视、发送遥控指令、读取应用列表和图标
-        NSAppTransportSecurity:
-          NSAllowsLocalNetworking: true
-          NSAllowsArbitraryLoads: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.luyiyi0000.tvremote
         PRODUCT_NAME: TVRemote
+        INFOPLIST_FILE: Support/Info.plist
         TARGETED_DEVICE_FAMILY: "1"
         CODE_SIGN_IDENTITY: ""
         CODE_SIGNING_REQUIRED: NO

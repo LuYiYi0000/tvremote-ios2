@@ -54,7 +54,7 @@ struct RootView: View {
         .sheet(isPresented: $showLogs) { LogSheet(store: store) }
         .sheet(isPresented: $store.codePrompt) { PairCodeSheet(store: store) }
         .onAppear { store.bootstrap() }
-        .onReceive(store.$toast) { value in
+        .onChange(of: store.toast) { value in
             guard let value = value else { return }
             DispatchQueue.main.asyncAfter(deadline: .now() + 2.4) {
                 if store.toast == value { store.toast = nil }

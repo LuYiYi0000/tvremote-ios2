@@ -35,7 +35,7 @@ final class TVStore: ObservableObject {
         }
         var icon: String {
             switch self {
-            case .remote: return "av.remote"
+            case .remote: return "dot.radiowaves.left.and.right"
             case .apps: return "square.grid.2x2"
             case .devices: return "wifi.router"
             case .settings: return "gearshape"
